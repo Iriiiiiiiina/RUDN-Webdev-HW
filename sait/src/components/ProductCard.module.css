@@ -1,0 +1,84 @@
+.card {
+    background: transparent;
+    padding: 0px;
+    border: 10px solid #d8f24305;
+    border-radius: 10px;
+    width: 380px;
+    height: 582px;
+}
+
+.card img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.content {
+    padding: 0 44px; 
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+    font-family: 'Montserrat'; 
+    font-size: 20px; 
+    font-weight: 500; 
+}
+
+.button {
+    background: #07d6e8fb; 
+    display: inline-block;
+    width: 163px;
+    height: 68px;
+    background: #FED84C;
+    color: #2E363E;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease; 
+    font-family: 'Montserrat'; 
+    font-size: 20px; 
+    font-weight: 500; 
+    text-align: center;
+    line-height: 68px; 
+}
+
+.button:hover {
+    background: #021a1cfb; 
+    color: white; 
+    transform: scale(1.03);
+}
+.counter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 163px; 
+    height: 61px;
+    background: #FED84C;
+    border-radius: 8px;
+    padding: 0 15px;
+    margin-top: 10px;
+}
+
+
+.counterBtn {
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #2E363E;
+}
+
+
+.counterValue {
+    font-size: 25px;
+    font-weight: 500;
+    color: #2E363E;
+}
+
+
+.total {
+    margin-top: 8px;
+    font-weight: 600;
+    font-size: 22px;
+}
